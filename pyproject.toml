@@ -1,0 +1,15 @@
+[project]
+name = "project-multitenancy"
+version = "0.1.0"
+description = "Here, I will demonstrate multitenancy in qdrant"
+readme = "README.md"
+authors = [
+    { name = "EddyGiusepe", email = "eddychirinos.unac@gmail.com" }
+]
+requires-python = ">=3.10, <3.14"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "ruff>=0.15.21",
+]
