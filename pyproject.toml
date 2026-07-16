@@ -14,7 +14,8 @@ dependencies = [
     "llama-index-vector-stores-qdrant>=0.10.2",
     "qdrant-client>=1.18.0",
     "fastembed>=0.8.0",
-    "html2text>=2025.4.15"
+    "html2text>=2025.4.15",
+    "python-dotenv>=1.2.2",
 ]
 
 [dependency-groups]

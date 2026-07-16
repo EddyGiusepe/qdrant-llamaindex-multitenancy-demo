@@ -216,3 +216,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+
+# EddyGiusepe:
+sec10k_qa_dataset.jsonl
