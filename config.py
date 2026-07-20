@@ -1,12 +1,18 @@
 import os
+
+from dotenv import find_dotenv, load_dotenv
 from qdrant_client import models
+
+_ = load_dotenv(find_dotenv()) # read local .env file
+
+HF_TOKEN = os.environ['HF_TOKEN']
 
 # ---------------------------------------------------------------------------
 # Qdrant connection
 # ---------------------------------------------------------------------------
 
 QDRANT_URL = os.getenv("QDRANT_URL", "http://localhost:6333")
-QDRANT_API_KEY = os.getenv("QDRANT_API_KEY", "th3s3cr3tk3y")  # None for local/unsecured
+QDRANT_API_KEY = os.getenv("QDRANT_API_KEY")  # None for local/unsecured
 
 COLLECTION = "sec10k_multitenant_demo"
 
@@ -86,7 +92,7 @@ CHUNK_OVERLAP = 200    # ~20% overlap between adjacent chunks
 # See: https://www.sec.gov/os/webmaster-faq#developers
 # ---------------------------------------------------------------------------
 
-SEC_USER_AGENT = "Pavan Kumar Mantha research admin@admin.com"
+SEC_USER_AGENT = "Eddy Giusepe research admin@admin.com"
 
 # ---------------------------------------------------------------------------
 # Eval Q&A dataset generation (step4)
