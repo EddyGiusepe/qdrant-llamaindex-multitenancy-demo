@@ -10,19 +10,19 @@ Este projeto foi baseado no artigo [Scaling Search for Multiple Customers with Q
 
 ## <font color="gree">Objetivo</font>
 
-O objetivo e demonstrar um pipeline RAG multitenant usando:
+O objetivo e demonstrar é implementar um `pipeline RAG multitenant` usando:
 
-- uma unica collection no Qdrant: `sec10k_multitenant_demo`;
-- quatro tenants: `honeywell`, `ge`, `3m` e `rtx`;
+- uma unica `collection` no Qdrant Cluster (no meu case usei Cluster): `sec10k_multitenant_demo`;
+- quatro `tenants`: `honeywell`, `ge`, `3m` e `rtx`;
 - isolamento por `tenant_id` e custom sharding;
-- busca hibrida com vetores densos e sparse/BM25;
-- embeddings locais via Ollama com `embeddinggemma:latest`;
-- geracao de respostas via Ollama com `gemma3:latest`;
+- busca hibrida com `vetores densos` e `sparse/BM25`;
+- embeddings locais via `Ollama` com `embeddinggemma:latest`;
+- geracao de respostas via `Ollama` com `gemma3:latest`;
 - documentos SEC 10-K como fonte de conhecimento.
 
 Neste projeto, o Qdrant usado e o Qdrant Cluster. Portanto, nao e necessario rodar um container local do Qdrant para o fluxo principal.
 
-## Arquivos Principais
+## <font color="gree">Arquivos Principais</font>
 
 `config.py` concentra as configuracoes do projeto: conexao com Qdrant, modelos Ollama, nome da collection, tenants, sharding, indices de payload, tamanho dos chunks e URLs dos filings SEC 10-K.
 
